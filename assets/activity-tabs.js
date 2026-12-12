@@ -30,7 +30,7 @@
         '오려 붙이는 퍼즐 만들기',
         '놀이하며 숫자 세기와 관계 이해하기',
       ],
-      image: 'assets/img/activiteit-2-nl-v2.webp',
+      image: 'assets/img/atividade-2-ko.webp',
       alt: '예시 페이지: 사물 기억하기', caption: '예시 페이지: 사물 기억하기',
     },
     {
@@ -42,7 +42,7 @@
         '그림과 부드러운 패턴을 그리며 차분해지기',
         '숫자에 맞춰 색칠하고 모양 알아보기',
       ],
-      image: 'assets/img/activiteit-3-nl-v2.webp',
+      image: 'assets/img/atividade-3-ko.webp',
       alt: '예시 페이지: 같은 그림 연결하기', caption: '예시 페이지: 같은 그림 연결하기',
     },
   ];
